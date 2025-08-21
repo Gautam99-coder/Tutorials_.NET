@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Tutorials_23SOEIT11603_GAUTAM.TUTORIAL_2
+{
+    internal class Q6
+    {
+        public static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+            Console.WriteLine("You entered the following {0} command line arguments:",
+                args.Length);
+
+            // Missing statement-1 to Missing statement-4:
+            for (int i = 0; i < args.Length; i++)
+            {
+                Console.WriteLine(args[i]);
+            }
+        }
+    }
+}
